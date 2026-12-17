@@ -1,0 +1,60 @@
+# Robots.txt for OttO - AI Mental Health & Stress Relief Companion
+# Website: https://meetotto.in
+
+User-agent: *
+Allow: /
+Disallow: /api/admin/
+Disallow: /api/private/
+
+# Welcome search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# Explicitly permit AI & Generative Engine Crawlers (for Google AI Overviews, ChatGPT Search, Claude, Perplexity)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Sitemap Index
+Sitemap: https://meetotto.in/sitemap.xml

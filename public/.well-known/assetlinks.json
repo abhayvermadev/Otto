@@ -1,0 +1,67 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "studio.ai.talktootto.twa",
+      "sha256_cert_fingerprints": [
+        "3B:22:B8:20:32:EA:E3:22:76:0A:2B:95:F0:5F:C4:E0:5A:DF:FA:E7:57:69:17:22:E8:1A:D4:78:29:52:86:90"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ottocompanion.app",
+      "sha256_cert_fingerprints": [
+        "3B:22:B8:20:32:EA:E3:22:76:0A:2B:95:F0:5F:C4:E0:5A:DF:FA:E7:57:69:17:22:E8:1A:D4:78:29:52:86:90",
+        "14:6D:E9:7F:0E:52:97:1E:E7:CE:0E:60:60:E0:F0:39:2E:37:37:D6:54:D3:55:77:7C:08:14:1F:60:12:78:D0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.talktootto.app",
+      "sha256_cert_fingerprints": [
+        "3B:22:B8:20:32:EA:E3:22:76:0A:2B:95:F0:5F:C4:E0:5A:DF:FA:E7:57:69:17:22:E8:1A:D4:78:29:52:86:90",
+        "14:6D:E9:7F:0E:52:97:1E:E7:CE:0E:60:60:E0:F0:39:2E:37:37:D6:54:D3:55:77:7C:08:14:1F:60:12:78:D0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.talktootto.app",
+      "sha256_cert_fingerprints": [
+        "3B:22:B8:20:32:EA:E3:22:76:0A:2B:95:F0:5F:C4:E0:5A:DF:FA:E7:57:69:17:22:E8:1A:D4:78:29:52:86:90",
+        "14:6D:E9:7F:0E:52:97:1E:E7:CE:0E:60:60:E0:F0:39:2E:37:37:D6:54:D3:55:77:7C:08:14:1F:60:12:78:D0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.talktootto",
+      "sha256_cert_fingerprints": [
+        "3B:22:B8:20:32:EA:E3:22:76:0A:2B:95:F0:5F:C4:E0:5A:DF:FA:E7:57:69:17:22:E8:1A:D4:78:29:52:86:90",
+        "14:6D:E9:7F:0E:52:97:1E:E7:CE:0E:60:60:E0:F0:39:2E:37:37:D6:54:D3:55:77:7C:08:14:1F:60:12:78:D0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.otto.app",
+      "sha256_cert_fingerprints": [
+        "3B:22:B8:20:32:EA:E3:22:76:0A:2B:95:F0:5F:C4:E0:5A:DF:FA:E7:57:69:17:22:E8:1A:D4:78:29:52:86:90",
+        "14:6D:E9:7F:0E:52:97:1E:E7:CE:0E:60:60:E0:F0:39:2E:37:37:D6:54:D3:55:77:7C:08:14:1F:60:12:78:D0"
+      ]
+    }
+  }
+]

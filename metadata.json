@@ -1,0 +1,6 @@
+{
+  "name": "OttO",
+  "description": "Here for now. Rooting for you to need me less",
+  "permissions": [],
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* Standalone PWA or Android Native App */
+@media all and (display-mode: standalone) {
+  :root {
+    --safe-top: max(env(safe-area-inset-top, 0px), 1.75rem);
+    --safe-bottom: max(env(safe-area-inset-bottom, 0px), 1.5rem);
+  }
+}
+
+.is-native-app {
+  --safe-top: max(env(safe-area-inset-top, 0px), 2.25rem);
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), 1.75rem);
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    min-height: 100%;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    background-color: #FAF8F5;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Support mobile notch and virtual navigation bars (back, home, recents) on Android */
+  .safe-bottom {
+    padding-bottom: max(1rem, var(--safe-bottom, 1rem));
+  }
+
+  .safe-top {
+    padding-top: max(0.75rem, var(--safe-top, 0.75rem));
+  }
+}

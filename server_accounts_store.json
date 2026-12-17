@@ -1,0 +1,91 @@
+{
+  "accounts": {
+    "abhayverma2951@gmail.com": {
+      "uid": "usr_fcfae7ebd9ebc821",
+      "email": "abhayverma2951@gmail.com",
+      "firstName": "Abhay",
+      "passwordHash": "ac117e02ecc6f096134e51360e2def2781ddd40cfe1b4800c3a2a720f5a341a1",
+      "createdAt": 1789844068728
+    },
+    "drabhayver@gmail.com": {
+      "uid": "QnRhEVIeh1g9a5iwJO2BIGvvnOY2",
+      "email": "drabhayver@gmail.com",
+      "firstName": "Abhay",
+      "passwordHash": "27be979986db40ddeb3a2a989df8bf0c27db71a9d7bfc6b029dddebddd6d6860",
+      "createdAt": 1792580910808
+    },
+    "drabhayver@gamil.com": {
+      "uid": "QnRhEVIeh1g9a5iwJO2BIGvvnOY2",
+      "email": "drabhayver@gmail.com",
+      "firstName": "Abhay",
+      "passwordHash": "27be979986db40ddeb3a2a989df8bf0c27db71a9d7bfc6b029dddebddd6d6860",
+      "createdAt": 1792580910808
+    }
+  },
+  "profiles": {
+    "usr_fcfae7ebd9ebc821": {
+      "uid": "usr_fcfae7ebd9ebc821",
+      "firstName": "Abhay",
+      "email": "abhayverma2951@gmail.com",
+      "friend": null,
+      "friends": [],
+      "personalDetails": {},
+      "subscription": {
+        "isPremium": false
+      },
+      "rollingSummary": {
+        "recentStressors": [],
+        "whatHasHelped": [],
+        "recurringPatterns": [],
+        "lastSeverity": "mild",
+        "summaryText": ""
+      },
+      "onboardingFriendAsked": false,
+      "createdAt": "2026-09-19T18:54:28.728Z",
+      "updatedAt": "2026-09-19T18:54:28.728Z"
+    },
+    "phone_p919876543210": {
+      "uid": "phone_p919876543210",
+      "firstName": "Abhay",
+      "email": "+919876543210@phone.otto.local",
+      "friend": null,
+      "friends": [],
+      "personalDetails": {},
+      "subscription": {
+        "isPremium": false
+      },
+      "rollingSummary": {
+        "recentStressors": [],
+        "whatHasHelped": [],
+        "recurringPatterns": [],
+        "lastSeverity": "mild",
+        "summaryText": ""
+      },
+      "onboardingFriendAsked": false,
+      "createdAt": "2026-09-19T18:54:42.746Z",
+      "updatedAt": "2026-09-19T18:54:42.746Z"
+    },
+    "QnRhEVIeh1g9a5iwJO2BIGvvnOY2": {
+      "uid": "QnRhEVIeh1g9a5iwJO2BIGvvnOY2",
+      "firstName": "Abhay",
+      "email": "drabhayver@gmail.com",
+      "friend": null,
+      "friends": [],
+      "personalDetails": {},
+      "subscription": {
+        "isPremium": false
+      },
+      "rollingSummary": {
+        "recentStressors": [],
+        "whatHasHelped": [],
+        "recurringPatterns": [],
+        "lastSeverity": "mild",
+        "summaryText": ""
+      },
+      "onboardingFriendAsked": false,
+      "createdAt": "2026-10-21T11:08:30.808Z",
+      "updatedAt": "2026-10-21T11:08:30.808Z"
+    }
+  },
+  "phoneOtps": {}
+}

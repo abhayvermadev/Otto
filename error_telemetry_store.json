@@ -1,0 +1,18 @@
+{
+  "reports": [
+    {
+      "message": "Test error",
+      "errorId": "err_test_123",
+      "severity": "warning",
+      "type": "custom",
+      "url": "http://localhost:3000",
+      "route": "/",
+      "platform": "web",
+      "userAgent": "test",
+      "breadcrumbs": [],
+      "timestamp": 1789222785690
+    }
+  ],
+  "totalCount": 1,
+  "lastReportedAt": 1792846514471
+}

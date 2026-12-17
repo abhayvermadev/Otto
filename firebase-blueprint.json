@@ -1,0 +1,73 @@
+{
+  "entities": {
+    "UserProfile": {
+      "collection": "users",
+      "fields": {
+        "firstName": { "type": "string", "description": "User's first name" },
+        "email": { "type": "string", "description": "User's email" },
+        "friend": {
+          "type": "object",
+          "description": "Primary friend's contact info (for backwards compatibility)",
+          "properties": {
+            "name": { "type": "string" },
+            "phone": { "type": "string" }
+          }
+        },
+        "friends": {
+          "type": "array",
+          "description": "List of safe friends for 'Help Me Say This'",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "phone": { "type": "string" },
+              "relationship": { "type": "string" },
+              "isDefault": { "type": "boolean" }
+            }
+          }
+        },
+        "personalDetails": {
+          "type": "object",
+          "description": "Optional details about user (occupation, hobbies, relaxation activities, preferredTone)",
+          "properties": {
+            "occupation": { "type": "string" },
+            "occupationType": { "type": "string" },
+            "hobbies": { "type": "string" },
+            "rechargeActivities": { "type": "string" },
+            "aboutMe": { "type": "string" },
+            "preferredTone": { "type": "string" }
+          }
+        },
+        "subscription": {
+          "type": "object",
+          "description": "User's premium subscription status and plan info",
+          "properties": {
+            "isPremium": { "type": "boolean" },
+            "plan": { "type": "string" },
+            "planName": { "type": "string" },
+            "expiresAt": { "type": "number" },
+            "startedAt": { "type": "number" }
+          }
+        },
+        "rollingSummary": {
+          "type": "object",
+          "description": "Short rolling memory: recent stressors, what's helped, patterns, last severity",
+          "properties": {
+            "recentStressors": { "type": "array" },
+            "whatHasHelped": { "type": "array" },
+            "recurringPatterns": { "type": "array" },
+            "lastSeverity": { "type": "string" },
+            "summaryText": { "type": "string" }
+          }
+        },
+        "onboardingFriendAsked": { "type": "boolean" },
+        "platform": { "type": "string", "description": "Platform where user registered: android or web" },
+        "authProvider": { "type": "string", "description": "Auth provider: google, email, or phone" },
+        "lastActiveAt": { "type": "string", "description": "Timestamp of last activity" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      }
+    }
+  }
+}

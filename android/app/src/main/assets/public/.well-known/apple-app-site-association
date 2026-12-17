@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TEAMID.in.talktootto.app",
+        "paths": ["*"]
+      },
+      {
+        "appID": "TEAMID.com.talktootto.app",
+        "paths": ["*"]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "TEAMID.in.talktootto.app",
+      "TEAMID.com.talktootto.app"
+    ]
+  }
+}
